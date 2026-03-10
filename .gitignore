@@ -1,0 +1,12 @@
+# Root-level files not needed in repo
+img10.jpg
+*.png
+*.docx
+.vscode/
+
+# Old/unused directories
+salus-trust-api/
+
+# OS files
+.DS_Store
+Thumbs.db
